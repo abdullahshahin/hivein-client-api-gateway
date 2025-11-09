@@ -1,0 +1,362 @@
+{
+    "media_files": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "query": "a one to 3 keywords value that has no spaces and separated by +",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "small"
+        }
+    ],
+    "pages": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "page name",
+            "user_id": 1,
+            "image": "A url or reference object { \"ref_type\": \"media_files\", \"ref_key\": \"reference ID that identfies a media file\" }",
+            "template": "full-width",
+            "description": "",
+            "status": "published",
+            "content_json": [
+                {
+                    "name": "predefined component name",
+                    "attributes": {"general object keys": "general object values"}
+                }
+            ]
+        }
+    ],
+    "slugs": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "key": "url that identifies this slug",
+            "reference_id": "A integer id or reference object { \"ref_type\": \"ref_name\", \"ref_key\": \"reference ID that identfies an entity\" }",
+            "reference_type": "predefined reference that will be resolved the caller",
+            "prefix": "prefix for the url"
+        }
+    ],
+    "settings": [
+      {
+          "key": "setting key name",
+          "value": "A string value or reference object { \"ref_type\": \"ref_name\", \"ref_key\": \"reference ID that identfies other entity\" }"
+      }
+  ],
+    "simple_sliders": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "hero banner name",
+            "key": "hero banner string ID",
+            "description": "description",
+            "status": "published"
+        }
+    ],
+    "simple_slider_items": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "simple_slider_id": "A string value or reference object { \"ref_type\": \"simple_sliders\", \"ref_key\": \"reference ID that identfies simple slider item\" }",
+            "title": "slide title",
+            "image": "A url or reference object { \"ref_type\": \"media_files\", \"ref_key\": \"reference ID that identfies a media file\" }",
+            "link": "the link to forward a page",
+            "description": "slide description",
+            "order": 1
+        }
+    ],
+    "brands": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "brand name",
+            "description": "description",
+            "website": "website",
+            "logo": "A url or reference object { \"ref_type\": \"media_files\", \"ref_key\": \"reference ID that identfies a media file\" }",
+            "status": "published",
+            "order": 1,
+            "is_featured": 1
+        }
+    ],
+    "categories": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "post category name",
+            "parent_id": "An integers or reference object { \"ref_type\": \"categories\", \"ref_key\": \"reference ID that identfies a category\" }",
+            "description": "description",
+            "status": "published",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "icon": "design-icon",
+            "order": 1,
+            "is_featured": 1,
+            "is_default": 0
+        }
+    ],
+    "tags": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "post tag name",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "description": "description",
+            "status": "published"
+        }
+    ],
+    "posts": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "post name",
+            "description": "description",
+            "content": "html content",
+            "status": "published",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "is_featured": 1,
+            "image": "A url or reference object { \"ref_type\": \"media_files\", \"ref_key\": \"reference ID that identfies a media file\" }",
+            "format_type": "standard",
+            "tag_ids": ["A list of integers or reference object { \"ref_type\": \"tags\", \"ref_key\": \"reference ID that identfies a a tag\" }"],
+            "category_ids": ["A list of integers or reference object { \"ref_type\": \"categories\", \"ref_key\": \"reference ID that identfies a a tag\" }"]
+        }
+    ],
+    "ads": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "name",
+            "expired_at": "date in formate of 2025-12-31T23:59:59Z",
+            "location": "predefined location",
+            "key": "string ID",
+            "image": "A url or reference object { \"ref_type\": \"media_files\", \"ref_key\": \"reference ID that identfies a media file\" }",
+            "url": "url to the ad",
+            "clicked": 0,
+            "order": 1,
+            "status": "published",
+            "open_in_new_tab": 0
+        }
+    ],
+    "menu_nodes": [
+        {
+            "menu_id": "An integers or reference object { \"ref_type\": \"menus\", \"ref_key\": \"reference ID that identfies a menu\" }",
+            "parent_id": "An integers or reference object { \"ref_type\": \"menu_nodes\", \"ref_key\": \"reference ID that identfies a menu_node\" }",
+            "reference_id": "An integers or reference object { \"ref_type\": \"some entity\", \"ref_key\": \"reference ID that identfies a page\" }",
+            "reference_type": "predefined reference type",
+            "url": "url location, please note that its either url or reference_id and reference_type",
+            "position": "number of the order of the item",
+            "title": "title",
+            "target": "_self",
+            "has_child": "0"
+        }
+    ],
+    "menus": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "name of the menu",
+            "slug": "slug or url",
+            "status": "published"
+        }
+    ],
+    "products": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "name",
+            "description": "description",
+            "content": "html content",
+            "status": "published",
+            "images": "A url or reference object { \"ref_type\": \"media_files\", \"ref_key\": \"reference ID that identfies a media file\" }",
+            "sku": "a form of sku",
+            "order": "integer order",
+            "quantity": "integer quantity",
+            "allow_checkout_when_out_of_stock": "1 or 0",
+            "with_storehouse_management": "1 or 0",
+            "is_featured": 1,
+            "brand_id": "A integer id or reference object { \"ref_type\": \"brands\", \"ref_key\": \"reference ID that identfies a brand\" }",
+            "is_variation": "1 or 0",
+            "sale_type": "integer 1 if there is a sale",
+            "price": "integer price",
+            "sale_price": "integer sale price",
+            "start_date": "date of a sale in form of 2025-01-01T00:00:00Z",
+            "end_date": "date of a sale in form of 2025-12-31T23:59:59Z",
+            "length": "integer",
+            "wide": "integer",
+            "height": "integer",
+            "weight": "integer",
+            "tax_id": "integer if tax exist",
+            "views": 0,
+            "stock_status": "in_stock",
+            "image": "A url or reference object { \"ref_type\": \"media_files\", \"ref_key\": \"reference ID that identfies a media file\" }",
+            "product_type": "physical",
+            "barcode": "integer barcode",
+            "cost_per_item": "integer"
+        }
+    ],
+    "product_categories": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "name",
+            "parent_id": "An integers or reference object { \"ref_type\": \"product_categories\", \"ref_key\": \"reference ID that identfies a category\" }",
+            "description": "Safe sleeping solutions for babies and toddlers",
+            "status": "published",
+            "order": 1,
+            "image": "A url or reference object { \"ref_type\": \"media_files\", \"ref_key\": \"reference ID that identfies a media file\" }",
+            "is_featured": 1,
+            "icon": "crib-icon",
+            "icon_image": "crib-icon.png"
+        }
+    ],
+    "product_collections": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "name",
+            "slug": "url",
+            "description": "description",
+            "image": "A url or reference object { \"ref_type\": \"media_files\", \"ref_key\": \"reference ID that identfies a media file\" }",
+            "status": "published",
+            "is_featured": 1
+        }
+    ],
+    "product_labels": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "name",
+            "color": "color name color code",
+            "status": "published"
+        }
+    ],
+    "product_tags": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "name",
+            "description": "description",
+            "status": "published"
+        }
+    ],
+    "product_relations": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "product_id": {
+                "ref_type": "products",
+                "ref_key": "products key Id reference"
+            },
+            "product_category_ids": [
+                {
+                    "ref_type": "product_categories",
+                    "ref_key": "product_categories key Id reference"
+                }
+            ],
+            "product_collection_ids": [
+                {
+                    "ref_type": "product_collections",
+                    "ref_key": "product_collections key Id reference"
+                }
+            ],
+            "product_label_ids": [
+                {
+                    "ref_type": "product_labels",
+                    "ref_key": "product_labels key Id reference"
+                }
+            ],
+            "product_tag_ids": [
+                {
+                    "ref_type": "product_tags",
+                    "ref_key": "product_tags key Id reference"
+                }
+            ]
+        }
+    ],
+    "faq_categories": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "General Questions",
+            "order": 1,
+            "status": "published",
+            "description": "Common questions about our baby furniture"
+        }
+    ],
+    "faqs": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "question": "Do you offer furniture assembly service?",
+            "answer": "Yes! We offer free assembly service for all furniture orders over $300.",
+            "category_id": {
+                "ref_type": "faq_categories",
+                "ref_key": "shipping"
+            },
+            "status": "published"
+        }
+    ],
+    "teams": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "name",
+            "photo": "sarah-williams.jpg",
+            "title": "Founder & CEO",
+            "location": "Portland, OR",
+            "socials": "instagram:@sarahbabydesign,pinterest:littledreamsco",
+            "status": "published",
+            "content": "<p>Sarah is a mom of three and child safety expert with over 10 years in furniture design...</p>",
+            "phone": "+1-555-DREAMS",
+            "email": "sarah@littledreams.com",
+            "address": "456 Children's Way, Portland, OR 97205",
+            "website": "https://sarahwilliams.com",
+            "description": "Passionate about creating safe, beautiful spaces for children"
+        }
+    ],
+    "testimonials": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "Jennifer Martinez",
+            "content": "The crib is absolutely beautiful and so well-made! My baby sleeps peacefully and I love that it converts to a toddler bed.",
+            "image": "jennifer-martinez.jpg",
+            "company": "First-time Mom",
+            "status": "published"
+        }
+    ],
+    "currencies": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "title": "US Dollar",
+            "symbol": "$",
+            "is_prefix_symbol": 1,
+            "decimals": 2,
+            "order": 0,
+            "is_default": true,
+            "exchange_rate": 1
+        }
+    ],
+    "languages": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "lang_name": "name such as English",
+            "lang_locale": "lang_locale such as en_US",
+            "lang_code": "lang_code such as en",
+            "lang_flag": "lang_flag such as us.png",
+            "lang_is_default": 1,
+            "lang_order": 0,
+            "lang_is_rtl": 0
+        }
+    ],
+    "announcements": [
+        {
+            "ref_key": "an string ID that identifies this entry for further reference",
+            "name": "name",
+            "content": "content",
+            "has_action": true,
+            "action_label": "action label",
+            "action_url": "action url",
+            "action_open_new_tab": "true or false",
+            "dismissible": "true or false",
+            "start_date": "optional date in form 2025-06-01T00:00:00Z",
+            "end_date": "optional date in form 2025-08-31T23:59:59Z",
+            "is_active": "true or false"
+        }
+    ],
+    "widgets": [
+      {
+          "ref_key": "an string ID that identifies this entry for further reference",
+          "widget_id": "predefined string ID",
+          "sidebar_id": "predefined string ID",
+          "theme": "predefined string ID",
+          "position": "integer order",
+          "data": "stringified json generic object"
+      }
+    ]
+  }

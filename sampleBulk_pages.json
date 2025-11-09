@@ -1,0 +1,355 @@
+{
+    "pages": [{
+        "ref_key": "home_page",
+        "name": "Home Theme 1",
+        "user_id": 1,
+        "image": null,
+        "template": "full-width",
+        "description": "",
+        "status": "published",
+        "content_json": [
+          {
+            "name": "simple-slider",
+            "attributes": {
+              "key": {
+                "ref_type": "simple_sliders_by_key", 
+                "ref_key": "hero_slider"
+              },
+              "style": "fashion",
+              "ads_1": {
+                "ref_type": "ads", 
+                "ref_key": "homepage_banne_1"
+              },
+              "ads_2": {
+                "ref_type": "ads", 
+                "ref_key": "homepage_banne_2"
+              },
+              "show_ads_title": false
+            }
+          },
+          {
+            "name": "theme-ads",
+            "attributes": {
+              "style": "fashion",
+              "key_1": {
+                "ref_type": "ads", 
+                "ref_key": "homepage_banne_1"
+              },
+              "key_2":{
+                "ref_type": "ads", 
+                "ref_key": "homepage_banne_2"
+              },
+              "key_3": {
+                "ref_type": "ads", 
+                "ref_key": "homepage_banne_1"
+              }
+            }
+          },
+          {
+            "name": "blog-posts",
+            "attributes": {
+              "paginate": 3,
+              "category_ids": [{
+                "ref_type": "categories",
+                "ref_key": "fashion_blog_category"
+              },{
+                "ref_type": "categories",
+                "ref_key": "news_blog_category"
+              }]
+            }
+          },
+          {
+            "name": "brands",
+            "attributes": {
+              "title": "brands",
+              "title_color": "#040404",
+              "background_color": "transparent",
+              "background_image": "icons/cat-icon-06.png",
+              "quantity": 2,
+              "name_1": "name 1",
+              "image_1": "icons/track-1.png",
+              "link_1": "/",
+              "name_2": "name2",
+              "image_2": "icons/payment.png",
+              "link_2": "/url"
+            }
+          },
+          {
+            "name": "deal-product",
+            "attributes": {
+              "flash_sale_id": true,
+              "style": "cosmetics",
+              "title": "title",
+              "marque_text": "text",
+              "marque_highlight_text": "text",
+              "marque_highlight_url": "/url",
+              "highlight_background": "icons/cat-icon-06.png"
+            }
+          },
+          {
+            "name": "featured-posts",
+            "attributes": {
+              "title": "title ",
+              "limit": 2,
+              "url": "/blog",
+              "text_color": "#040404",
+              "background_color": "#F8F8F8"
+            }
+          },
+          {
+            "name": "features",
+            "attributes": {
+              "quantity": 2,
+              "title_1": "title2",
+              "subtitle_1": "subtitle",
+              "description_1": "subtitle and descr",
+              "image_1": "icons/track-1.png",
+              "button_label_1": "click here",
+              "button_url_1": "/home",
+              "title_2": "title",
+              "subtitle_2": "subtitle",
+              "description_2": "descr",
+              "image_2": "icons/product-det-2.png",
+              "button_label_2": "Save",
+              "button_url_2": "/save"
+            }
+          },
+          {
+            "name": "gallery",
+            "attributes": {
+              "title": "gallary1",
+              "limit": 2,
+              "subtitle": "substitle"
+            }
+          },
+          {
+            "name": "media",
+            "attributes": {
+              "url": "http://local",
+              "width": 420,
+              "height": 315
+            }
+          },
+          {
+            "name": "products-by-categories",
+            "attributes": {
+              "category_ids": "3,8",
+              "number_of_products": 4
+            }
+          },
+          {
+            "name": "products-slide",
+            "attributes": {
+              "title": "title",
+              "limit": 2,
+              "type": "featured"
+            }
+          },
+          {
+            "name": "recently-viewed-products",
+            "attributes": {
+              "title": "title"
+            }
+          },
+          {
+            "name": "services",
+            "attributes": {
+              "items_per_view": true,
+              "quantity": 6,
+              "title_1": "story1",
+              "url_1": "/url",
+              "description_1": "asd",
+              "image_1": "icons/product-det-4.png",
+              "title_2": "story2",
+              "url_2": "/url",
+              "description_2": "asdads",
+              "image_2": "icons/product-det-4.png"
+            }
+          },
+          {
+            "name": "shop-location",
+            "attributes": {
+              "quantity": 4,
+              "name_1": "name",
+              "address_1": "address",
+              "phone_1": 12345,
+              "hours_1": 12,
+              "image_1": "icons/product-det-4.png"
+            }
+          },
+          {
+            "name": "team",
+            "attributes": {
+              "title": "team",
+              "subtitle": "team",
+              "team_ids": true
+            }
+          },
+          {
+            "name": "testimonials",
+            "attributes": {
+              "title": "ads",
+              "limit": 10,
+              "background_color": "#fff",
+              "card_color": "#fcf6f4"
+            }
+          },
+          {
+            "name": "product-categories",
+            "attributes": {
+              "title": "Top &lt;span&gt;Categories&lt;/span&gt;",
+              "category_ids": [{
+                "ref_type": "product_categories",
+                "ref_key": "footwear"
+              },{
+                "ref_type": "product_categories",
+                "ref_key": "running_shoes"
+              }],
+              "style": "wooden"
+            }
+          },
+          {
+            "name": "deal-product",
+            "attributes": {
+              "flash_sale_id": true,
+              "style": "wooden"
+            }
+          },
+          {
+            "name": "gallery",
+            "attributes": {
+              "title": "sample-shop",
+              "limit": 6,
+              "subtitle": "Follow On"
+            }
+          }
+        ]
+      },
+      {
+        "ref_key": "contact_page",
+        "name": "Contact",
+        "user_id": 1,
+        "image": null,
+        "template": "full-width",
+        "description": null,
+        "status": "published",
+        "content_json": [
+          {
+            "name": "contact-form",
+            "attributes": {
+              "show_contact_form": "&quot;1&quot;",
+              "title": "&quot;Sent",
+              "quantity": "&quot;2&quot;",
+              "icon_1": "&quot;http://localhost:8080/storage/contact/icon-1.png&quot;",
+              "content_1": "&quot;contact@your",
+              "icon_2": "&quot;http://localhost:8080/storage/contact/icon-2.png&quot;",
+              "content_2": "&quot;502",
+              "show_social_info": "&quot;1&quot;",
+              "social_info_label": "&quot;Find",
+              "social_info_icon": "&quot;http://localhost:8080/storage/contact/icon-3.png&quot;"
+            }
+          }
+        ]
+      },
+      {
+        "ref_key": "about_page",
+        "name": "About Us",
+        "content_json": [{
+            "name": "about",
+            "attributes": {
+              "image_1": "icons/product-det-4.png",
+              "image_2": "icons/product-det-1.png",
+              "logo": "icons/box.png",
+              "title": "<h1>About Our Company</h1><p>We are a leading athletic gear retailer...</p",
+              "subtitle": "<h1>About Our Company</h1><p>We are a leading athletic gear retailer...</p",
+              "story_text_1": "title",
+              "story_text_2": "title",
+              "list_item_1": "item",
+              "list_item_url_1": "/item",
+              "list_item_2": "item",
+              "list_item_url_2": "/item",
+              "list_item_3": "item",
+              "list_item_url_3": "/item",
+              "list_item_4": "item",
+              "list_item_url_4": "/item",
+              "list_item_5": "item",
+              "list_item_url_5": "/item"
+            }
+        },
+        {
+          "name": "faqs",
+          "attributes": {
+            "category_ids": [{
+                "ref_type": "faq_categories",
+                "ref_key": "general"
+              },{
+                "ref_type": "faq_categories",
+                "ref_key": "shipping"
+              }]
+          }
+        }],
+        "user_id": 1,
+        "image": "about-us-hero.jpg",
+        "template": "default",
+        "description": "Learn more about our company and mission",
+        "status": "published"
+      },
+      {
+        "ref_key": "coming_soon_page",
+        "name": "Coming Soon",
+        "content_json": [{
+            "name": "coming-soon",
+            "attributes": {
+              "title": "coming soon page title",
+              "subtitle": "subtitle",
+              "time": "1988-08-11",
+              "background_image": "icons/hours.png",
+              "show_subscribe_form": false
+            }
+          },
+          {
+            "name": "contact-box",
+            "attributes": {
+              "title": "contact box",
+              "address": "home address",
+              "phone": 123456,
+              "email": "email@ac.com",
+              "hours": 12,
+              "show_contact_form": true,
+              "button_label_1": "label",
+              "button_url_1": "/label",
+              "button_icon_1": "fab fa-500px",
+              "button_label_2": "label2",
+              "button_url_2": "/label2",
+              "button_icon_2": "fa fa-address-book"
+            }
+        }],
+        "user_id": 1,
+        "image": "about-us-hero.jpg",
+        "template": "default",
+        "description": "Learn more about our company and mission",
+        "status": "published"
+      }],
+      "slugs": [
+        {
+          "ref_key": "nike_air_max_slug",
+          "key": "home-theme-1",
+          "reference_id": {
+            "ref_type": "pages",
+            "ref_key": "home_page"
+          },
+          "reference_type": "Botble\\Page\\Models\\Page",
+          "prefix": ""
+        },
+        {
+          "ref_key": "about_page_slug",
+          "key": "about-us",
+          "reference_id": {
+            "ref_type": "pages",
+            "ref_key": "about_page"
+          },
+          "reference_type": "Botble\\Page\\Models\\Page",
+          "prefix": ""
+        }
+      ]
+}

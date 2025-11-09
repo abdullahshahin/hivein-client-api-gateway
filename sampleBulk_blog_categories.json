@@ -1,0 +1,121 @@
+{
+  "categories": [
+    {
+      "ref_key": "fashion_blog_category",
+      "name": "Fashion",
+      "parent_id": 0,
+      "description": "Fashion posts and articles",
+      "status": "published",
+      "author_id": 1,
+      "author_type": "Botble\\ACL\\Models\\User",
+      "icon": "blog-icon",
+      "order": 1,
+      "is_featured": 1,
+      "is_default": 0
+    },
+    {
+      "ref_key": "news_blog_category",
+      "name": "News",
+      "parent_id": 0,
+      "description": "News posts and articles",
+      "status": "published",
+      "author_id": 1,
+      "author_type": "Botble\\ACL\\Models\\User",
+      "icon": "blog-icon",
+      "order": 1,
+      "is_featured": 1,
+      "is_default": 0
+    },
+    {
+      "ref_key": "tech_news_blog_category",
+      "name": "Technology News",
+      "parent_id": {
+        "ref_type": "categories",
+        "ref_key": "news_blog_category"
+      },
+      "description": "Latest technology news and updates",
+      "status": "published",
+      "author_id": 1,
+      "author_type": "Botble\\ACL\\Models\\User",
+      "order": 1,
+      "is_featured": 1
+    }
+  ],
+  "tags": [
+    {
+      "ref_key": "running",
+      "name": "Running",
+      "author_id": 1,
+      "author_type": "Botble\\ACL\\Models\\User",
+      "description": "Running related content and products",
+      "status": "published"
+    },
+    {
+      "ref_key": "basketball",
+      "name": "Basketball", 
+      "author_id": 1,
+      "author_type": "Botble\\ACL\\Models\\User",
+      "description": "Basketball gear and content",
+      "status": "published"
+    },
+    {
+      "ref_key": "technology",
+      "name": "Technology",
+      "author_id": 1,
+      "author_type": "Botble\\ACL\\Models\\User", 
+      "description": "Technology and innovation topics",
+      "status": "published"
+    }
+  ],
+  "posts": [
+    {
+      "ref_key": "welcome_post",
+      "name": "Welcome to Our Athletic Gear Blog",
+      "description": "Discover the latest trends in athletic footwear and gear",
+      "content": "<h1>Welcome!</h1><p>We're excited to share our expertise in athletic gear...</p>",
+      "status": "published",
+      "author_id": 1,
+      "author_type": "Botble\\ACL\\Models\\User",
+      "is_featured": 1,
+      "image": "welcome-post-hero.jpg",
+      "format_type": "standard",
+      "tag_ids": [
+        {
+          "ref_type": "tags",
+          "ref_key": "running"
+        },
+        {
+          "ref_type": "tags", 
+          "ref_key": "basketball"
+        }
+      ],
+      "category_ids": [
+        {
+          "ref_type": "categories",
+          "ref_key": "fashion_blog_category"
+        }
+      ]
+    },
+    {
+      "ref_key": "tech_post",
+      "name": "The Future of Smart Athletic Gear",
+      "description": "How technology is revolutionizing athletic equipment",
+      "content": "<h1>Smart Gear Revolution</h1><p>Technology integration in sports equipment...</p>",
+      "status": "published",
+      "author_id": 1,
+      "is_featured": 0,
+      "tag_ids": [
+        {
+          "ref_type": "tags",
+          "ref_key": "technology"
+        }
+      ],
+      "category_ids": [
+        {
+          "ref_type": "categories", 
+          "ref_key": "news_blog_category"
+        }
+      ]
+    }
+  ]
+}

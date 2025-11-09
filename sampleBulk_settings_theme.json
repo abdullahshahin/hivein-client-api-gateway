@@ -1,0 +1,343 @@
+{ 
+    "settings": [
+    {
+        "key": "activated_plugins",
+        "value": "[\"sale-popup\",\"ecommerce\",\"notification-plus\",\"ecommerce-notification\",\"blog\",\"payment\",\"simple-slider\",\"contact\",\"newsletter\",\"ads\"]"
+    },
+    {
+        "key": "media_random_hash",
+        "value": "2ffad69d48084d05ef367b37e9a2d301"
+    },
+    {
+        "key": "theme",
+        "value": "theme1"
+    },
+    {
+        "key": "theme-theme1-preloader_enabled",
+        "value": "yes"
+    },
+    {
+        "key": "theme-theme1-preloader_version",
+        "value": "v2"
+    },
+    {
+        "key": "theme-theme1-sticky_header_enabled",
+        "value": "yes"
+    },
+    {
+        "key": "theme-theme1-sticky_header_mobile_enabled",
+        "value": "yes"
+    },
+    {
+        "key": "theme-theme1-bottom_mobile_menu_enabled",
+        "value": "yes"
+    },
+    {
+        "key": "theme-theme1-hotline",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-breadcrumb_background",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-login_background",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-register_background",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-404_not_found_icon",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-order_tracking_background",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-site_title",
+        "value": "ChocoNouro"
+    },
+    {
+        "key": "theme-theme1-show_site_name",
+        "value": "0"
+    },
+    {
+        "key": "theme-theme1-seo_title",
+        "value": "High Quality Chocolate"
+    },
+    {
+        "key": "theme-theme1-seo_description",
+        "value": "High Quality Chocolate"
+    },
+    {
+        "key": "theme-theme1-seo_og_image",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-theme_breadcrumb_enabled",
+        "value": "0"
+    },
+    {
+        "key": "theme-theme1-primary_font",
+        "value": "Jost"
+    },
+    {
+        "key": "theme-theme1-primary_color",
+        "value": "rgb(111, 14, 175)"
+    },
+    {
+        "key": "theme-theme1-header_style",
+        "value": "default"
+    },
+    {
+        "key": "theme-theme1-collapsing_product_categories_on_homepage",
+        "value": "no"
+    },
+    {
+        "key": "theme-theme1-breadcrumb_background_color",
+        "value": "#F8F8F8"
+    },
+    {
+        "key": "theme-theme1-footer_background_color",
+        "value": "#F8F8F8"
+    },
+    {
+        "key": "theme-theme1-footer_text_color",
+        "value": "#000000"
+    },
+    {
+        "key": "theme-theme1-footer_text_muted_color",
+        "value": "#686666"
+    },
+    {
+        "key": "theme-theme1-footer_border_color",
+        "value": "#E0E0E0"
+    },
+    {
+        "key": "theme-theme1-footer_bottom_background_color",
+        "value": "#ededed"
+    },
+    {
+        "key": "theme-theme1-social_links",
+        "value": "[]"
+    },
+    {
+        "key": "theme-theme1-homepage_id",
+        "value": {
+            "ref_type": "pages",
+            "ref_key": "home_page"
+          }
+    },
+    {
+        "key": "theme-theme1-logo_light",
+        "value": "logo.png"
+    },
+    {
+        "key": "theme-theme1-favicon",
+        "value": "logo.png"
+    },
+    {
+        "key": "theme-theme1-logo",
+        "value": "logo.png"
+    },
+    {
+        "key": "theme-theme1-facebook_comment_enabled_in_product",
+        "value": "no"
+    },
+    {
+        "key": "theme-theme1-facebook_chat_enabled",
+        "value": "no"
+    },
+    {
+        "key": "theme-theme1-facebook_page_id",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-facebook_comment_enabled_in_post",
+        "value": "no"
+    },
+    {
+        "key": "theme-theme1-facebook_app_id",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-facebook_admins",
+        "value": "[]"
+    },
+    {
+        "key": "api_layer_api_value",
+        "value": ""
+    },
+    {
+        "key": "payment_cod_status",
+        "value": "1"
+    },
+    {
+        "key": "payment_bank_transfer_status",
+        "value": "1"
+    },
+    {
+        "key": "theme-theme1-blog_page_id",
+        "value": "3"
+    },
+    {
+        "key": "theme-theme1-number_of_posts_in_a_category",
+        "value": "12"
+    },
+    {
+        "key": "theme-theme1-number_of_posts_in_a_tag",
+        "value": "12"
+    },
+    {
+        "key": "theme-theme1-cart_footer_description",
+        "value": "12"
+    },
+    {
+        "key": "theme-theme1-display_product_categories_select_on_header",
+        "value": "yes"
+    },
+    {
+        "key": "theme-theme1-display_product_categories_on_mobile_menu",
+        "value": "yes"
+    },
+    {
+        "key": "theme-theme1-ecommerce_product_gallery_image_style",
+        "value": "vertical"
+    },
+    {
+        "key": "theme-theme1-default_product_list_layout",
+        "value": "list"
+    },
+    {
+        "key": "theme-theme1-ecommerce_products_page_layout",
+        "value": "left_sidebar"
+    },
+    {
+        "key": "theme-theme1-ecommerce_header_categories_limit",
+        "value": "10"
+    },
+    {
+        "key": "theme-theme1-ecommerce_product_listing_page_slug",
+        "value": "products"
+    },
+    {
+        "key": "theme-theme1-number_of_products_per_page",
+        "value": "12"
+    },
+    {
+        "key": "theme-theme1-number_of_cross_sale_product",
+        "value": "4"
+    },
+    {
+        "key": "theme-theme1-max_filter_price",
+        "value": "0"
+    },
+    {
+        "key": "theme-theme1-logo_in_the_checkout_page",
+        "value": ""
+    },
+    {
+        "key": "theme-theme1-ecommerce_term_and_privacy_policy_url",
+        "value": ""
+    },
+    {
+        "key": "admin_logo",
+        "value": "logo.png"
+    },
+    {
+        "key": "admin_favicon",
+        "value": "logo.png"
+    },
+    {
+        "key": "login_screen_backgrounds",
+        "value": "[]"
+    },
+    {
+        "key": "admin_title",
+        "value": "NouroApp ltd."
+    },
+    {
+        "key": "rich_editor",
+        "value": "ckeditor"
+    },
+    {
+        "key": "admin_appearance_layout",
+        "value": "vertical"
+    },
+    {
+        "key": "admin_appearance_show_menu_item_icon",
+        "value": "1"
+    },
+    {
+        "key": "admin_appearance_container_width",
+        "value": "container-xl"
+    },
+    {
+        "key": "show_admin_bar",
+        "value": "1"
+    },
+    {
+        "key": "show_theme_guideline_link",
+        "value": "1"
+    },
+    {
+        "key": "admin_primary_font",
+        "value": "Inter"
+    },
+    {
+        "key": "admin_primary_color",
+        "value": "rgb(153, 0, 255)"
+    },
+    {
+        "key": "admin_secondary_color",
+        "value": "rgb(86, 22, 129)"
+    },
+    {
+        "key": "admin_heading_color",
+        "value": "inherit"
+    },
+    {
+        "key": "admin_text_color",
+        "value": "#182433"
+    },
+    {
+        "key": "admin_link_color",
+        "value": "#206bc4"
+    },
+    {
+        "key": "admin_link_hover_color",
+        "value": "#1a569d"
+    },
+    {
+        "key": "admin_appearance_custom_css",
+        "value": ""
+    },
+    {
+        "key": "admin_appearance_custom_header_js",
+        "value": ""
+    },
+    {
+        "key": "admin_appearance_custom_body_js",
+        "value": ""
+    },
+    {
+        "key": "admin_appearance_custom_footer_js",
+        "value": ""
+    },
+    {
+        "key": "admin_appearance_locale_direction",
+        "value": "ltr"
+    },
+    {
+        "key": "is_completed_get_started",
+        "value": "1"
+    },
+    {
+        "key": "Primary_font",
+        "value": "Loved by the King"
+    }
+]
+}

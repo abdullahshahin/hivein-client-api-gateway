@@ -1,0 +1,21 @@
+{
+    "menus":[
+    {
+        "ref_key": "main_menu",
+        "name": "Main menu",
+        "slug": "main-menu",
+        "status": "published"
+    },
+    {
+        "ref_key": "my_account",
+        "name": "My Account",
+        "slug": "my-account",
+        "status": "published"
+    },
+    {
+        "ref_key": "information",
+        "name": "Information",
+        "slug": "information",
+        "status": "published"
+    }]
+}

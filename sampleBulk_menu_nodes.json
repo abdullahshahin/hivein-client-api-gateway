@@ -1,0 +1,183 @@
+{
+  "menu_nodes": 
+  [{
+      "menu_id": {
+          "ref_type": "menus",
+          "ref_key": "main_menu"
+      },
+      "parent_id": "0",
+      "reference_id": {
+          "ref_type": "pages",
+          "ref_key": "home"
+      },
+      "reference_type": "\\Botble\\Page\\Models\\Page",
+      "url": "",
+      "position": "0",
+      "title": "Home",
+      "target": "_self",
+      "has_child": "0"
+  },
+  {
+      "menu_id": {
+          "ref_type": "menus",
+          "ref_key": "main_menu"
+      },
+      "parent_id": "0",
+      "reference_id": {
+          "ref_type": "pages",
+          "ref_key": "product-categories"
+      },
+      "reference_type": "\\Botble\\Page\\Models\\Page",
+      "url": "/product-categories",
+      "position": "1",
+      "title": "Shop Categories",
+      "target": "_self",
+      "has_child": "0"
+  },
+  {
+      "menu_id": {
+          "ref_type": "menus",
+          "ref_key": "main_menu"
+      },
+      "parent_id": "0",
+      "reference_id": {
+          "ref_type": "pages",
+          "ref_key": "about"
+      },
+      "reference_type": "\\Page\\Models\\Page",
+      "url": "/about",
+      "position": "3",
+      "title": "About Us",
+      "target": "_self",
+      "has_child": "0"
+  },
+  {
+      "menu_id": {
+          "ref_type": "menus",
+          "ref_key": "main_menu"
+      },
+      "parent_id": "0",
+      "reference_id": {
+          "ref_type": "pages",
+          "ref_key": "contact"
+      },
+      "reference_type": "\\Page\\Models\\Page",
+      "url": "/contact",
+      "position": "3",
+      "title": "Contact Us",
+      "target": "_self",
+      "has_child": "0"
+  },
+  {
+    "menu_id": {
+        "ref_type": "menus",
+        "ref_key": "my-account"
+    },
+    "parent_id": "0",
+    "reference_id": "0",
+    "reference_type": "\\Page\\Models\\Page",
+    "url": "/login",
+    "position": "3",
+    "title": "Login",
+    "target": "_self",
+    "has_child": "0"
+  },
+  {
+    "menu_id": {
+        "ref_type": "menus",
+        "ref_key": "my-account"
+    },
+    "parent_id": "0",
+    "reference_id": "0",
+    "reference_type": "\\Page\\Models\\Page",
+    "url": "/signup",
+    "position": "3",
+    "title": "Sign UP",
+    "target": "_self",
+    "has_child": "0"
+  },
+  {
+    "menu_id": {
+        "ref_type": "menus",
+        "ref_key": "my-account"
+    },
+    "parent_id": "0",
+    "reference_id": "0",
+    "reference_type": "\\Page\\Models\\Page",
+    "url": "/track",
+    "position": "3",
+    "title": "Track Your Order",
+    "target": "_self",
+    "has_child": "0"
+  },
+  {
+    "menu_id": {
+        "ref_type": "menus",
+        "ref_key": "my-account"
+    },
+    "parent_id": "0",
+    "reference_id": "0",
+    "reference_type": "\\Page\\Models\\Page",
+    "url": "/shipment",
+    "position": "3",
+    "title": "Shipment Policy",
+    "target": "_self",
+    "has_child": "0"
+  },
+  {
+    "menu_id": {
+        "ref_type": "menus",
+        "ref_key": "information"
+    },
+    "parent_id": "0",
+    "reference_id": "0",
+    "reference_type": "\\Page\\Models\\Page",
+    "url": "/story",
+    "position": "3",
+    "title": "Our Story",
+    "target": "_self",
+    "has_child": "0"
+  },
+  {
+    "menu_id": {
+        "ref_type": "menus",
+        "ref_key": "information"
+    },
+    "parent_id": "0",
+    "reference_id": "0",
+    "reference_type": "\\Page\\Models\\Page",
+    "url": "/careers",
+    "position": "3",
+    "title": "Careers",
+    "target": "_self",
+    "has_child": "0"
+  },
+  {
+    "menu_id": {
+        "ref_type": "menus",
+        "ref_key": "information"
+    },
+    "parent_id": "0",
+    "reference_id": "0",
+    "reference_type": "\\Page\\Models\\Page",
+    "url": "/news",
+    "position": "3",
+    "title": "Press Release",
+    "target": "_self",
+    "has_child": "0"
+  },
+  {
+    "menu_id": {
+        "ref_type": "menus",
+        "ref_key": "information"
+    },
+    "parent_id": "0",
+    "reference_id": "0",
+    "reference_type": "\\Page\\Models\\Page",
+    "url": "/policy",
+    "position": "3",
+    "title": "Privacy Policy",
+    "target": "_self",
+    "has_child": "0"
+  }]
+}

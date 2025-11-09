@@ -1,0 +1,33 @@
+{"ads": [
+    {
+      "ref_key": "homepage_banne_1",
+      "name": "Homepage Hero Banner 1",
+      "expired_at": "2024-12-31T23:59:59Z",
+      "location": "homepage_hero",
+      "key": "homepage_hero_banner",
+      "image": "hero-banner.jpg",
+      "url": "/products/nike-air-max",
+      "clicked": 0,
+      "order": 1,
+      "status": "published",
+      "open_in_new_tab": 0,
+      "tablet_image": "hero-banner-tablet.jpg",
+      "mobile_image": "hero-banner-mobile.jpg"
+    },
+    {
+        "ref_key": "homepage_banne2",
+        "name": "Homepage Hero Banner 2",
+        "expired_at": "2024-12-31T23:59:59Z",
+        "location": "homepage_hero",
+        "key": "homepage_hero_banner",
+        "image": "hero-banner.jpg",
+        "url": "/products/nike-air-max",
+        "clicked": 0,
+        "order": 1,
+        "status": "published",
+        "open_in_new_tab": 0,
+        "tablet_image": "hero-banner-tablet.jpg",
+        "mobile_image": "hero-banner-mobile.jpg"
+      }
+  ]
+}

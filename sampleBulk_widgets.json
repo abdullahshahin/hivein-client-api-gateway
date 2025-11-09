@@ -1,0 +1,44 @@
+{
+    "widgets": [
+        {
+            "ref_key": "footer_newsletter1",
+            "widget_id": "SiteInfoWidget",
+            "sidebar_id": "footer_sidebar",
+            "theme": "theme1",
+            "position": 0,
+            "data": "{\"description\":\"Elegant pink origami design three dimensional view and decoration co-exist. Great for adding a decorative touch to any rooms decor.\",\"logo\":null}"
+        },
+        {
+            "ref_key": "CustomMenuWidget2",
+            "widget_id": "CustomMenuWidget",
+            "sidebar_id": "footer_sidebar",
+            "theme": "theme1",
+            "position": 1,
+            "data": "{\"name\":\"Information\",\"menu_id\":\"information\"}"
+        },
+        {
+            "ref_key": "CustomMenuWidget3",
+            "widget_id": "CustomMenuWidget",
+            "sidebar_id": "footer_sidebar",
+            "theme": "theme1",
+            "position": 2,
+            "data": "{\"name\":\"My Account\",\"menu_id\":\"my-account\"}"
+        },
+        {
+            "ref_key": "CustomMenuWidget4",
+            "widget_id": "CustomMenuWidget",
+            "sidebar_id": "footer_sidebar",
+            "theme": "theme1",
+            "position": 3,
+            "data": "{\"name\":\"Social Network\",\"menu_id\":\"social-network\"}"
+        },
+        {
+            "ref_key": "SiteCopyrightWidget1",
+            "widget_id": "SiteCopyrightWidget",
+            "sidebar_id": "footer_bottom_sidebar",
+            "theme": "theme1",
+            "position": 0,
+            "data": "{\"description\":\"Copyright 2025 © Your Store. All rights reserved. Powered by Oreon.\"}"
+        }
+      ]
+}

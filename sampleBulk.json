@@ -1,0 +1,1817 @@
+{
+    "media_files": [
+        {
+            "ref_key": "brands_logo_1",
+            "query": "baby+bed+brand",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "small"
+        },
+        {
+            "ref_key": "brands_logo_2",
+            "query": "baby+clothing+brand",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "small"
+        },
+        {
+            "ref_key": "contact_image_1",
+            "query": "contact",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "small"
+        },
+        {
+            "ref_key": "about_us_image_1",
+            "query": "about",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"landscape",
+            "size": "small"
+        },
+        {
+            "ref_key": "coming_soon_page_background_image_1",
+            "query": "coming+soon",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"landscape",
+            "size": "full"
+        },
+        {
+            "ref_key": "blog_page_background_image_1",
+            "query": "blogs",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"landscape",
+            "size": "small"
+        },
+        {
+            "ref_key": "simple_slider_items_image_1",
+            "query": "baby+crib",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"landscape",
+            "size": "small"
+        },
+        {
+            "ref_key": "simple_slider_items_image_2",
+            "query": "toddler+bed",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"landscape",
+            "size": "small"
+        },
+        {
+            "ref_key": "posts_image_1",
+            "query": "nursery",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"landscape",
+            "size": "small"
+        },
+        {
+            "ref_key": "posts_image_2",
+            "query": "child+safty",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"landscape",
+            "size": "small"
+        },
+        {
+            "ref_key": "ads_image_1",
+            "query": "on+sale",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "thumb"
+        },
+        {
+            "ref_key": "ads_image_2",
+            "query": "discount",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "thumb"
+        },
+        {
+            "ref_key": "products_image_1",
+            "query": "child+bedroom",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "thumb"
+        },
+        {
+            "ref_key": "products_image_2",
+            "query": "baby+bag",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "thumb"
+        },
+        {
+            "ref_key": "features_image_1",
+            "query": "child+safty",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "thumb"
+        },
+        {
+            "ref_key": "features_image_2",
+            "query": "bed+assembly",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "thumb"
+        },
+        {
+            "ref_key": "services_image_1",
+            "query": "child+room+design",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "thumb"
+        },
+        {
+            "ref_key": "services_image_2",
+            "query": "child+toys",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "orientation":"portrait",
+            "size": "thumb"
+        },
+        {
+            "ref_key": "shop-location_image_1",
+            "query": "shop+location",
+            "page": "1",
+            "per_page": "1",
+            "order_by": "popular",
+            "auto_save": "true",
+            "user_id": "1",
+            "folder_id": "0",
+            "size": "thumb"
+        }
+    ],
+    "pages": [
+        {
+            "ref_key": "home_page",
+            "name": "Home Theme 1",
+            "user_id": 1,
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "contact_image_1"
+            },
+            "template": "full-width",
+            "description": "",
+            "status": "published",
+            "content_json": [
+                {
+                    "name": "simple-slider",
+                    "attributes": {
+                        "key": {
+                            "ref_type": "simple_sliders_by_key",
+                            "ref_key": "hero_slider"
+                        },
+                        "style": "furniture",
+                        "ads_1": {
+                            "ref_type": "ads",
+                            "ref_key": "homepage_banne_1"
+                        },
+                        "ads_2": {
+                            "ref_type": "ads",
+                            "ref_key": "homepage_banne_2"
+                        },
+                        "show_ads_title": false
+                    }
+                },
+                {
+                    "name": "theme-ads",
+                    "attributes": {
+                        "style": "kids",
+                        "key_1": {
+                            "ref_type": "ads",
+                            "ref_key": "homepage_banne_1"
+                        },
+                        "key_2": {
+                            "ref_type": "ads",
+                            "ref_key": "homepage_banne_2"
+                        },
+                        "key_3": {
+                            "ref_type": "ads",
+                            "ref_key": "homepage_banne_1"
+                        }
+                    }
+                },
+                {
+                    "name": "blog-posts",
+                    "attributes": {
+                        "paginate": 3,
+                        "category_ids": [
+                            {
+                                "ref_type": "categories",
+                                "ref_key": "nursery_blog_category"
+                            },
+                            {
+                                "ref_type": "categories",
+                                "ref_key": "parenting_blog_category"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "brands",
+                    "attributes": {
+                        "title": "brands",
+                        "title_color": "#040404",
+                        "background_color": "transparent",
+                        "background_image": "images.png",
+                        "quantity": 2,
+                        "name_1": "safe delivery",
+                        "image_1": {
+                            "ref_type": "media_files",
+                            "ref_key": "brands_logo_1"
+                        },
+                        "link_1": "/",
+                        "name_2": "secure payment",
+                        "image_2": {
+                            "ref_type": "media_files",
+                            "ref_key": "brands_logo_2"
+                        },
+                        "link_2": "/url"
+                    }
+                },
+                {
+                    "name": "deal-product",
+                    "attributes": {
+                        "flash_sale_id": true,
+                        "style": "baby",
+                        "title": "Nursery Sale",
+                        "marque_text": "Up to 40% off cribs",
+                        "marque_highlight_text": "Shop Now",
+                        "marque_highlight_url": "/cribs",
+                        "highlight_background": "icons/baby-mobile-icon.png"
+                    }
+                },
+                {
+                    "name": "featured-posts",
+                    "attributes": {
+                        "title": "Parenting Tips",
+                        "limit": 2,
+                        "url": "/blog",
+                        "text_color": "#040404",
+                        "background_color": "#FFF8DC"
+                    }
+                },
+                {
+                    "name": "features",
+                    "attributes": {
+                        "quantity": 2,
+                        "title_1": "Safe & Non-Toxic",
+                        "subtitle_1": "Child Safety First",
+                        "description_1": "All our furniture meets the highest safety standards",
+                        "image_1": {
+                            "ref_type": "media_files",
+                            "ref_key": "features_image_1"
+                        },
+                        "button_label_1": "Learn More",
+                        "button_url_1": "/safety",
+                        "title_2": "Free Assembly",
+                        "subtitle_2": "Professional Setup",
+                        "description_2": "We'll assemble your nursery furniture for free",
+                        "image_2":{
+                            "ref_type": "media_files",
+                            "ref_key": "features_image_2"
+                        },
+                        "button_label_2": "Book Service",
+                        "button_url_2": "/assembly"
+                    }
+                },
+                {
+                    "name": "gallery",
+                    "attributes": {
+                        "title": "Nursery Gallery",
+                        "limit": 2,
+                        "subtitle": "Design Inspiration"
+                    }
+                },
+                {
+                    "name": "products-by-categories",
+                    "attributes": {
+                        "category_ids": "3,8",
+                        "number_of_products": 4
+                    }
+                },
+                {
+                    "name": "products-slide",
+                    "attributes": {
+                        "title": "Featured Furniture",
+                        "limit": 2,
+                        "type": "featured"
+                    }
+                },
+                {
+                    "name": "recently-viewed-products",
+                    "attributes": {
+                        "title": "Recently Viewed"
+                    }
+                },
+                {
+                    "name": "services",
+                    "attributes": {
+                        "items_per_view": true,
+                        "quantity": 6,
+                        "title_1": "Room Design",
+                        "url_1": "/design-service",
+                        "description_1": "Professional nursery design consultation",
+                        "image_1": {
+                            "ref_type": "media_files",
+                            "ref_key": "services_image_1"
+                        },
+                        "title_2": "Child Creatvity Toys",
+                        "url_2": "/safety-check",
+                        "description_2": "Complete room safety assessment",
+                        "image_2": {
+                            "ref_type": "media_files",
+                            "ref_key": "services_image_2"
+                        }
+                    }
+                },
+                {
+                    "name": "shop-location",
+                    "attributes": {
+                        "quantity": 4,
+                        "name_1": "Little Dreams Store",
+                        "address_1": "123 Baby Lane, Nursery City",
+                        "phone_1": 5551234567,
+                        "hours_1": 10,
+                        "image_1": {
+                            "ref_type": "media_files",
+                            "ref_key": "shop-location_image_1"
+                        }
+                    }
+                },
+                {
+                    "name": "team",
+                    "attributes": {
+                        "title": "Our Team",
+                        "subtitle": "Child Safety Experts",
+                        "team_ids": true
+                    }
+                },
+                {
+                    "name": "testimonials",
+                    "attributes": {
+                        "title": "Happy Parents",
+                        "limit": 10,
+                        "background_color": "#fff",
+                        "card_color": "#f0f8ff"
+                    }
+                },
+                {
+                    "name": "product-categories",
+                    "attributes": {
+                        "title": "Shop by &lt;span&gt;Age&lt;/span&gt;",
+                        "category_ids": [
+                            {
+                                "ref_type": "product_categories",
+                                "ref_key": "category_1"
+                            },
+                            {
+                                "ref_type": "product_categories",
+                                "ref_key": "category_2"
+                            }
+                        ],
+                        "style": "pastel"
+                    }
+                },
+                {
+                    "name": "deal-product",
+                    "attributes": {
+                        "flash_sale_id": true,
+                        "style": "playful"
+                    }
+                },
+                {
+                    "name": "gallery",
+                    "attributes": {
+                        "title": "Little Dreams",
+                        "limit": 6,
+                        "subtitle": "Follow Us"
+                    }
+                }
+            ]
+        },
+        {
+            "ref_key": "contact_page",
+            "name": "Contact",
+            "user_id": 1,
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "contact_image_1"
+            },
+            "template": "full-width",
+            "description": null,
+            "status": "published",
+            "content_json": [
+                {
+                    "name": "contact-form",
+                    "attributes": {
+                        "show_contact_form": "&quot;1&quot;",
+                        "title": "&quot;Get in Touch",
+                        "quantity": "&quot;2&quot;",
+                        "icon_1": "&quot;http://localhost:8080/storage/contact/email-icon.png&quot;",
+                        "content_1": "&quot;support@littledreams.com",
+                        "icon_2": "&quot;http://localhost:8080/storage/contact/phone-icon.png&quot;",
+                        "content_2": "&quot;1-800-BABY-ROOM",
+                        "show_social_info": "&quot;1&quot;",
+                        "social_info_label": "&quot;Follow Us",
+                        "social_info_icon": "&quot;http://localhost:8080/storage/contact/social-icon.png&quot;"
+                    }
+                }
+            ]
+        },
+        {
+            "ref_key": "about_page",
+            "name": "About Us",
+            "content_json": [
+                {
+                    "name": "about",
+                    "attributes": {
+                        "image_1": "icons/happy-family.png",
+                        "image_2": "icons/nursery-room.png",
+                        "logo": "icons/baby-logo.png",
+                        "title": "<h1>About Little Dreams</h1><p>We specialize in creating safe, beautiful spaces for babies and children...</p>",
+                        "subtitle": "<h1>About Little Dreams</h1><p>We specialize in creating safe, beautiful spaces for babies and children...</p>",
+                        "story_text_1": "Our Mission",
+                        "story_text_2": "Safety First",
+                        "list_item_1": "Cribs & Toddler Beds",
+                        "list_item_url_1": "/cribs",
+                        "list_item_2": "Nursery Furniture",
+                        "list_item_url_2": "/furniture",
+                        "list_item_3": "Educational Toys",
+                        "list_item_url_3": "/toys",
+                        "list_item_4": "Room Decor",
+                        "list_item_url_4": "/decor",
+                        "list_item_5": "Safety Products",
+                        "list_item_url_5": "/safety"
+                    }
+                },
+                {
+                    "name": "faqs",
+                    "attributes": {
+                        "category_ids": [
+                            {
+                                "ref_type": "faq_categories",
+                                "ref_key": "general"
+                            },
+                            {
+                                "ref_type": "faq_categories",
+                                "ref_key": "shipping"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "user_id": 1,
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "about_us_image_1"
+            },
+            "template": "default",
+            "description": "Learn more about our mission to create safe, beautiful spaces for children",
+            "status": "published"
+        },
+        {
+            "ref_key": "coming_soon_page",
+            "name": "Coming Soon",
+            "content_json": [
+                {
+                    "name": "coming-soon",
+                    "attributes": {
+                        "title": "New Collection Coming Soon",
+                        "subtitle": "Magical playroom furniture",
+                        "time": "2025-09-15",
+                        "background_image": {
+                            "ref_type": "media_files",
+                            "ref_key": "coming_soon_page_background_image_1"
+                        },
+                        "show_subscribe_form": true
+                    }
+                },
+                {
+                    "name": "contact-box",
+                    "attributes": {
+                        "title": "Visit Our Showroom",
+                        "address": "456 Children's Way, Baby Town",
+                        "phone": 8001234567,
+                        "email": "info@littledreams.com",
+                        "hours": 9,
+                        "show_contact_form": true,
+                        "button_label_1": "Instagram",
+                        "button_url_1": "/instagram",
+                        "button_icon_1": "fab fa-instagram",
+                        "button_label_2": "Pinterest",
+                        "button_url_2": "/pinterest",
+                        "button_icon_2": "fab fa-pinterest"
+                    }
+                }
+            ],
+            "user_id": 1,
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "coming_soon_page_background_image_1"
+            },
+            "template": "default",
+            "description": "Beautiful nursery and children's furniture coming soon",
+            "status": "published"
+        },
+        {
+            "ref_key": "blog_page",
+            "name": "Parenting Blog",
+            "content": "Tips and inspiration for creating the perfect nursery",
+            "user_id": 1,
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "blog_page_background_image_1"
+            },
+            "template": "default",
+            "description": "Parenting tips and nursery design inspiration",
+            "status": "published"
+        }
+    ],
+    "slugs": [
+        {
+            "ref_key": "home_theme_slug",
+            "key": "home-theme-1",
+            "reference_id": {
+                "ref_type": "pages",
+                "ref_key": "home_page"
+            },
+            "reference_type": "Botble\\Page\\Models\\Page",
+            "prefix": ""
+        },
+        {
+            "ref_key": "about_page_slug",
+            "key": "about-us",
+            "reference_id": {
+                "ref_type": "pages",
+                "ref_key": "about_page"
+            },
+            "reference_type": "Botble\\Page\\Models\\Page",
+            "prefix": ""
+        },
+        {
+            "ref_key": "contact_page_slug",
+            "key": "contact-us",
+            "reference_id": {
+                "ref_type": "pages",
+                "ref_key": "contact_page"
+            },
+            "reference_type": "Botble\\Page\\Models\\Page",
+            "prefix": ""
+        },
+        {
+            "ref_key": "soon_page_slug",
+            "key": "soon",
+            "reference_id": {
+                "ref_type": "pages",
+                "ref_key": "coming_soon_page"
+            },
+            "reference_type": "Botble\\Page\\Models\\Page",
+            "prefix": ""
+        },
+        {
+          "ref_key": "wooden_crib_ref",
+          "key": "wooden_convertible_crib",
+          "reference_id": {
+            "ref_type": "products",
+            "ref_key": "wooden_crib"
+          },
+          "reference_type": "Botble\\Ecommerce\\Models\\Product",
+          "prefix": "products"
+        },
+        {
+          "ref_key": "kids_bookshelf_ref",
+          "key": "montessori_bookshelf",
+          "reference_id": {
+            "ref_type": "products",
+            "ref_key": "kids_bookshelf"
+          },
+          "reference_type": "Botble\\Ecommerce\\Models\\Product",
+          "prefix": "products"
+        },
+        {
+          "ref_key": "nursery_design_post_slug",
+          "key": "nursery_design_tips",
+          "reference_id": {
+            "ref_type": "posts",
+            "ref_key": "nursery_design_post"
+          },
+          "reference_type": "Botble\\Blog\\Models\\Post",
+          "prefix": "blog"
+        },
+        {
+          "ref_key": "safety_post_slug",
+          "key": "child_safety_guide",
+          "reference_id": {
+            "ref_type": "posts",
+            "ref_key": "safety_post"
+          },
+          "reference_type": "Botble\\Blog\\Models\\Post",
+          "prefix": "blog"
+        }
+    ],
+    "settings": [
+      {
+          "key": "api_enabled",
+          "value": "0"
+      },
+      {
+          "key": "payment_cod_status",
+          "value": "1"
+      },
+      {
+          "key": "payment_bank_transfer_status",
+          "value": "1"
+      },
+      {
+          "key": "admin_favicon",
+          "value": "http://localhost:8080/storage/general/baby-favicon.png"
+      },
+      {
+          "key": "admin_logo",
+          "value": "http://localhost:8080/storage/general/little-dreams-logo.png"
+      },
+      {
+          "key": "permalink-botble-blog-models-post",
+          "value": "blog"
+      },
+      {
+          "key": "permalink-botble-blog-models-category",
+          "value": "blog"
+      },
+      {
+          "key": "payment_cod_description",
+          "value": "Please pay money directly to the delivery person upon receipt (Cash on Delivery)."
+      },
+      {
+          "key": "payment_bank_transfer_description",
+          "value": "Please send payment to our bank account: Little Dreams Bank - Account: 12345678."
+      },
+      {
+          "key": "payment_stripe_payment_type",
+          "value": "stripe_checkout"
+      },
+      {
+          "key": "plugins_ecommerce_customer_new_order_status",
+          "value": "0"
+      },
+      {
+          "key": "plugins_ecommerce_admin_new_order_status",
+          "value": "0"
+      },
+      {
+          "key": "ecommerce_is_enabled_support_digital_products",
+          "value": "1"
+      },
+      {
+          "key": "ecommerce_load_countries_states_cities_from_location_plugin",
+          "value": "0"
+      },
+      {
+          "key": "ecommerce_product_sku_format",
+          "value": "LD-[%Y]-[%S]"
+      },
+      {
+          "key": "language_hide_default",
+          "value": "1"
+      },
+      {
+          "key": "language_switcher_display",
+          "value": "dropdown"
+      },
+      {
+          "key": "language_display",
+          "value": "all"
+      },
+      {
+          "key": "language_hide_languages",
+          "value": "[]"
+      },
+      {
+          "key": "ecommerce_store_name",
+          "value": "Little Dreams Baby Store"
+      },
+      {
+          "key": "ecommerce_store_phone",
+          "value": "1-800-BABY-ROOM"
+      },
+      {
+          "key": "ecommerce_store_address",
+          "value": "123 Children's Boulevard"
+      },
+      {
+          "key": "ecommerce_store_state",
+          "value": "California"
+      },
+      {
+          "key": "ecommerce_store_city",
+          "value": "San Francisco"
+      },
+      {
+          "key": "ecommerce_store_country",
+          "value": "United States"
+      },
+      {
+          "key": "announcement_max_width",
+          "value": "1390"
+      },
+      {
+          "key": "announcement_text_color",
+          "value": "#fff"
+      },
+      {
+          "key": "announcement_background_color",
+          "value": "transparent"
+      },
+      {
+          "key": "announcement_placement",
+          "value": "theme"
+      },
+      {
+          "key": "announcement_text_alignment",
+          "value": "start"
+      },
+      {
+          "key": "announcement_dismissible",
+          "value": "0"
+      },
+      {
+          "key": "simple_slider_using_assets",
+          "value": "0"
+      },
+      {
+          "key": "activated_plugins",
+          "value": "[\"language\",\"language-advanced\",\"sale-popup\",\"ecommerce\",\"notification-plus\",\"ecommerce-notification\",\"ads\",\"analytics\",\"announcement\",\"blog\",\"contact\",\"cookie-consent\",\"faq\",\"gallery\",\"location\",\"newsletter\",\"payment\",\"simple-slider\",\"store-support\",\"team\",\"marketplace\",\"testimonial\",\"translation\"]"
+      },
+      {
+          "key": "media_random_hash",
+          "value": "b8e7d91a34c2f5e6a9b1c4d7f2e8a5b3"
+      },
+      {
+          "key": "theme",
+          "value": "theme1"
+      },
+      {
+          "key": "theme-theme1-preloader_enabled",
+          "value": "yes"
+      },
+      {
+          "key": "theme-theme1-preloader_version",
+          "value": "v2"
+      },
+      {
+          "key": "theme-theme1-sticky_header_enabled",
+          "value": "yes"
+      },
+      {
+          "key": "theme-theme1-sticky_header_mobile_enabled",
+          "value": "yes"
+      },
+      {
+          "key": "theme-theme1-bottom_mobile_menu_enabled",
+          "value": "yes"
+      },
+      {
+          "key": "theme-theme1-hotline",
+          "value": "1-800-BABY-HELP"
+      },
+      {
+          "key": "theme-theme1-breadcrumb_background",
+          "value": ""
+      },
+      {
+          "key": "theme-theme1-login_background",
+          "value": ""
+      },
+      {
+          "key": "theme-theme1-register_background",
+          "value": ""
+      },
+      {
+          "key": "theme-theme1-404_not_found_icon",
+          "value": ""
+      },
+      {
+          "key": "theme-theme1-order_tracking_background",
+          "value": ""
+      },
+      {
+          "key": "theme-theme1-site_title",
+          "value": "Little Dreams"
+      },
+      {
+          "key": "theme-theme1-show_site_name",
+          "value": "1"
+      },
+      {
+          "key": "theme-theme1-seo_title",
+          "value": "Safe & Beautiful Baby Furniture"
+      },
+      {
+          "key": "theme-theme1-seo_description",
+          "value": "Create the perfect nursery with our safe, non-toxic baby and children's furniture"
+      },
+      {
+          "key": "theme-theme1-seo_og_image",
+          "value": ""
+      },
+      {
+          "key": "theme-theme1-theme_breadcrumb_enabled",
+          "value": "1"
+      },
+      {
+          "key": "theme-theme1-primary_font",
+          "value": "Nunito"
+      },
+      {
+          "key": "theme-theme1-primary_color",
+          "value": "rgb(255, 182, 193)"
+      },
+      {
+          "key": "theme-theme1-header_style",
+          "value": "default"
+      },
+      {
+          "key": "theme-theme1-collapsing_product_categories_on_homepage",
+          "value": "no"
+      },
+      {
+          "key": "theme-theme1-breadcrumb_background_color",
+          "value": "#FFF8DC"
+      },
+      {
+          "key": "theme-theme1-footer_background_color",
+          "value": "#F0F8FF"
+      },
+      {
+          "key": "theme-theme1-footer_text_color",
+          "value": "#2C3E50"
+      },
+      {
+          "key": "theme-theme1-footer_text_muted_color",
+          "value": "#7F8C8D"
+      },
+      {
+          "key": "theme-theme1-footer_border_color",
+          "value": "#E8F4FD"
+      },
+      {
+          "key": "theme-theme1-footer_bottom_background_color",
+          "value": "#D6EAF8"
+      },
+      {
+          "key": "theme-theme1-social_links",
+          "value": "[]"
+      },
+      {
+          "key": "theme-theme1-homepage_id",
+          "value": {
+              "ref_type": "pages",
+              "ref_key": "home_page"
+          }
+      },
+      {
+          "key": "theme-theme1-logo_light",
+          "value": "little-dreams-logo.png"
+      },
+      {
+          "key": "theme-theme1-favicon",
+          "value": "baby-favicon.png"
+      },
+      {
+          "key": "theme-theme1-logo",
+          "value": "little-dreams-logo.png"
+      },
+      {
+          "key": "theme-theme1-facebook_comment_enabled_in_product",
+          "value": "yes"
+      },
+      {
+          "key": "theme-theme1-facebook_chat_enabled",
+          "value": "yes"
+      },
+      {
+          "key": "theme-theme1-facebook_page_id",
+          "value": "littledreamsbaby"
+      },
+      {
+          "key": "theme-theme1-facebook_comment_enabled_in_post",
+          "value": "yes"
+      },
+      {
+          "key": "theme-theme1-facebook_app_id",
+          "value": ""
+      },
+      {
+          "key": "theme-theme1-facebook_admins",
+          "value": "[]"
+      },
+      {
+          "key": "api_layer_api_value",
+          "value": ""
+      },
+      {
+          "key": "payment_cod_status",
+          "value": "1"
+      },
+      {
+          "key": "payment_bank_transfer_status",
+          "value": "1"
+      },
+      {
+          "key": "theme-theme1-blog_page_id",
+          "value": {
+              "ref_type": "pages",
+              "ref_key": "blog_page"
+          }
+      },
+      {
+          "key": "theme-theme1-number_of_posts_in_a_category",
+          "value": "12"
+      },
+      {
+          "key": "theme-theme1-number_of_posts_in_a_tag",
+          "value": "12"
+      },
+      {
+          "key": "theme-theme1-cart_footer_description",
+          "value": "Safe delivery for precious cargo"
+      },
+      {
+          "key": "theme-theme1-display_product_categories_select_on_header",
+          "value": "yes"
+      },
+      {
+          "key": "theme-theme1-display_product_categories_on_mobile_menu",
+          "value": "yes"
+      },
+      {
+          "key": "theme-theme1-ecommerce_product_gallery_image_style",
+          "value": "vertical"
+      },
+      {
+          "key": "theme-theme1-default_product_list_layout",
+          "value": "grid"
+      },
+      {
+          "key": "theme-theme1-ecommerce_products_page_layout",
+          "value": "left_sidebar"
+      },
+      {
+          "key": "theme-theme1-ecommerce_header_categories_limit",
+          "value": "8"
+      },
+      {
+          "key": "theme-theme1-ecommerce_product_listing_page_slug",
+          "value": "furniture"
+      },
+      {
+          "key": "theme-theme1-number_of_products_per_page",
+          "value": "16"
+      },
+      {
+          "key": "theme-theme1-number_of_cross_sale_product",
+          "value": "6"
+      },
+      {
+          "key": "theme-theme1-max_filter_price",
+          "value": "2000"
+      },
+      {
+          "key": "theme-theme1-logo_in_the_checkout_page",
+          "value": ""
+      },
+      {
+          "key": "theme-theme1-ecommerce_term_and_privacy_policy_url",
+          "value": "/child-safety-policy"
+      },
+      {
+          "key": "admin_logo",
+          "value": "little-dreams-logo.png"
+      },
+      {
+          "key": "admin_favicon",
+          "value": "baby-favicon.png"
+      },
+      {
+          "key": "login_screen_backgrounds",
+          "value": "[]"
+      },
+      {
+          "key": "admin_title",
+          "value": "Little Dreams Admin"
+      },
+      {
+          "key": "rich_editor",
+          "value": "ckeditor"
+      },
+      {
+          "key": "admin_appearance_layout",
+          "value": "vertical"
+      },
+      {
+          "key": "admin_appearance_show_menu_item_icon",
+          "value": "1"
+      },
+      {
+          "key": "admin_appearance_container_width",
+          "value": "container-xl"
+      },
+      {
+          "key": "show_admin_bar",
+          "value": "1"
+      },
+      {
+          "key": "show_theme_guideline_link",
+          "value": "1"
+      },
+      {
+          "key": "admin_primary_font",
+          "value": "Inter"
+      },
+      {
+          "key": "admin_primary_color",
+          "value": "rgb(255, 182, 193)"
+      },
+      {
+          "key": "admin_secondary_color",
+          "value": "rgb(173, 216, 230)"
+      },
+      {
+          "key": "admin_heading_color",
+          "value": "inherit"
+      },
+      {
+          "key": "admin_text_color",
+          "value": "#2C3E50"
+      },
+      {
+          "key": "admin_link_color",
+          "value": "#3498DB"
+      },
+      {
+          "key": "admin_link_hover_color",
+          "value": "#2980B9"
+      },
+      {
+          "key": "admin_appearance_custom_css",
+          "value": ""
+      },
+      {
+          "key": "admin_appearance_custom_header_js",
+          "value": ""
+      },
+      {
+          "key": "admin_appearance_custom_body_js",
+          "value": ""
+      },
+      {
+          "key": "admin_appearance_custom_footer_js",
+          "value": ""
+      },
+      {
+          "key": "admin_appearance_locale_direction",
+          "value": "ltr"
+      },
+      {
+          "key": "is_completed_get_started",
+          "value": "1"
+      },
+      {
+          "key": "Primary_font",
+          "value": "Fredoka One"
+      }
+  ],
+    "simple_sliders": [
+        {
+            "ref_key": "hero_slider",
+            "name": "Homepage Hero Slider",
+            "key": "homepage_hero_slider",
+            "description": "Main slider for homepage showcasing nursery furniture",
+            "status": "published"
+        }
+    ],
+    "simple_slider_items": [
+        {
+            "ref_key": "hero_slide_1",
+            "simple_slider_id": {
+                "ref_type": "simple_sliders",
+                "ref_key": "hero_slider"
+            },
+            "title": "Dream Nursery Collection",
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "simple_slider_items_image_1"
+            },
+            "link": "/products/cribs",
+            "description": "Create the perfect space for your little one",
+            "order": 1
+        },
+        {
+            "ref_key": "hero_slide_2",
+            "simple_slider_id": {
+                "ref_type": "simple_sliders",
+                "ref_key": "hero_slider"
+            },
+            "title": "Safe & Stylish Furniture",
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "simple_slider_items_image_2"
+            },
+            "link": "/products/furniture",
+            "description": "Child-safe furniture that grows with your family",
+            "order": 2
+        }
+    ],
+    "brands": [
+        {
+            "ref_key": "brand_1",
+            "name": "DreamCraft",
+            "description": "Premium wooden nursery furniture handcrafted with love",
+            "website": "https://www.dreamcraft.com",
+            "logo": {
+                "ref_type": "media_files",
+                "ref_key": "brands_logo_1"
+            },
+            "status": "published",
+            "order": 1,
+            "is_featured": 1
+        },
+        {
+            "ref_key": "brand_2",
+            "name": "SafeNest",
+            "description": "Award-winning safety-first baby furniture",
+            "website": "https://www.safenest.com",
+            "logo": {
+                "ref_type": "media_files",
+                "ref_key": "brands_logo_2"
+            },
+            "status": "published",
+            "order": 2,
+            "is_featured": 1
+        }
+    ],
+    "categories": [
+        {
+            "ref_key": "nursery_blog_category",
+            "name": "Nursery Design",
+            "parent_id": 0,
+            "description": "Nursery design inspiration and tips",
+            "status": "published",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "icon": "design-icon",
+            "order": 1,
+            "is_featured": 1,
+            "is_default": 0
+        },
+        {
+            "ref_key": "parenting_blog_category",
+            "name": "Parenting Tips",
+            "parent_id": 0,
+            "description": "Helpful parenting advice and child development tips",
+            "status": "published",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "icon": "parenting-icon",
+            "order": 2,
+            "is_featured": 1,
+            "is_default": 0
+        },
+        {
+            "ref_key": "safety_blog_category",
+            "name": "Child Safety",
+            "parent_id": {
+                "ref_type": "categories",
+                "ref_key": "parenting_blog_category"
+            },
+            "description": "Important child safety information and guidelines",
+            "status": "published",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "order": 1,
+            "is_featured": 1
+        }
+    ],
+    "tags": [
+        {
+            "ref_key": "nursery",
+            "name": "Nursery",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "description": "Nursery design and furniture content",
+            "status": "published"
+        },
+        {
+            "ref_key": "toddler",
+            "name": "Toddler",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "description": "Toddler room furniture and decor",
+            "status": "published"
+        },
+        {
+            "ref_key": "safety",
+            "name": "Safety",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "description": "Child safety and baby-proofing topics",
+            "status": "published"
+        }
+    ],
+    "posts": [
+        {
+            "ref_key": "nursery_design_post",
+            "name": "10 Essential Tips for Designing the Perfect Nursery",
+            "description": "Create a safe, beautiful, and functional space for your baby",
+            "content": "<h1>Welcome to Nursery Design!</h1><p>Designing a nursery is one of the most exciting parts of preparing for your baby...</p>",
+            "status": "published",
+            "author_id": 1,
+            "author_type": "Botble\\ACL\\Models\\User",
+            "is_featured": 1,
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "posts_image_1"
+            },
+            "format_type": "standard",
+            "tag_ids": [
+                {
+                    "ref_type": "tags",
+                    "ref_key": "nursery"
+                },
+                {
+                    "ref_type": "tags",
+                    "ref_key": "safety"
+                }
+            ],
+            "category_ids": [
+                {
+                    "ref_type": "categories",
+                    "ref_key": "nursery_blog_category"
+                }
+            ]
+        },
+        {
+            "ref_key": "safety_post",
+            "name": "Baby-Proofing Your Home: A Complete Safety Checklist",
+            "description": "Essential safety measures every parent should know",
+            "content": "<h1>Child Safety First</h1><p>Creating a safe environment for your child is every parent's priority...</p>",
+            "status": "published",
+            "author_id": 1,
+            "is_featured": 1,
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "posts_image_2"
+            },
+            "tag_ids": [
+                {
+                    "ref_type": "tags",
+                    "ref_key": "safety"
+                }
+            ],
+            "category_ids": [
+                {
+                    "ref_type": "categories",
+                    "ref_key": "parenting_blog_category"
+                }
+            ]
+        }
+    ],
+    "ads": [
+        {
+            "ref_key": "homepage_banne_1",
+            "name": "Homepage Nursery Banner 1",
+            "expired_at": "2025-12-31T23:59:59Z",
+            "location": "homepage_hero",
+            "key": "homepage_hero_banner_1",
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "ads_image_1"
+            },
+            "url": "/products/convertible-cribs",
+            "clicked": 0,
+            "order": 1,
+            "status": "published",
+            "open_in_new_tab": 0
+        },
+        {
+            "ref_key": "homepage_banne_2",
+            "name": "Homepage Kids Banner 2",
+            "expired_at": "2025-12-31T23:59:59Z",
+            "location": "homepage_hero",
+            "key": "homepage_hero_banner_2",
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "ads_image_2"
+            },
+            "url": "/products/toddler-beds",
+            "clicked": 0,
+            "order": 2,
+            "status": "published",
+            "open_in_new_tab": 0
+        }
+    ],
+    "menu_nodes": [
+        {
+            "menu_id": {
+                "ref_type": "menus",
+                "ref_key": "main_menu"
+            },
+            "parent_id": "0",
+            "reference_id": {
+                "ref_type": "pages",
+                "ref_key": "home_page"
+            },
+            "reference_type": "\\Botble\\Page\\Models\\Page",
+            "url": "",
+            "position": "0",
+            "title": "Home",
+            "target": "_self",
+            "has_child": "0"
+        },
+        {
+            "menu_id": {
+                "ref_type": "menus",
+                "ref_key": "main_menu"
+            },
+            "parent_id": "0",
+            "reference_id": {
+                "ref_type": "pages",
+                "ref_key": "contact_page"
+            },
+            "reference_type": "\\Botble\\Page\\Models\\Page",
+            "url": "/contact-us",
+            "position": "1",
+            "title": "Contact Us",
+            "target": "_self",
+            "has_child": "0"
+        },
+        {
+            "menu_id": {
+                "ref_type": "menus",
+                "ref_key": "main_menu"
+            },
+            "parent_id": "0",
+            "reference_id": {
+                "ref_type": "pages",
+                "ref_key": "about_page"
+            },
+            "reference_type": "\\Page\\Models\\Page",
+            "url": "/about-us",
+            "position": "3",
+            "title": "About Us",
+            "target": "_self",
+            "has_child": "0"
+        },
+        {
+            "menu_id": {
+                "ref_type": "menus",
+                "ref_key": "main_menu"
+            },
+            "parent_id": "0",
+            "reference_id": {
+                "ref_type": "pages",
+                "ref_key": "coming_soon_page"
+            },
+            "reference_type": "\\Page\\Models\\Page",
+            "url": "/soon",
+            "position": "4",
+            "title": "New Collection",
+            "target": "_self",
+            "has_child": "0"
+        }
+    ],
+    "menus": [
+        {
+            "ref_key": "main_menu",
+            "name": "Main menu",
+            "slug": "main-menu",
+            "status": "published"
+        },
+        {
+            "ref_key": "my_account",
+            "name": "My Account",
+            "slug": "my-account",
+            "status": "published"
+        },
+        {
+            "ref_key": "information",
+            "name": "Information",
+            "slug": "information",
+            "status": "published"
+        }
+    ],
+    "products": [
+        {
+            "ref_key": "wooden_crib",
+            "name": "DreamCraft Convertible Wooden Crib",
+            "description": "Premium solid wood convertible crib that grows from baby to toddler bed.",
+            "content": "<h2>Product Details</h2><p>Handcrafted from sustainable hardwood with non-toxic finish...</p>",
+            "status": "published",
+            "images": "wooden-crib-1.jpg,wooden-crib-2.jpg,wooden-crib-3.jpg",
+            "sku": "DC-CRIB-001-NAT",
+            "order": 1,
+            "quantity": 25,
+            "allow_checkout_when_out_of_stock": 0,
+            "with_storehouse_management": 1,
+            "is_featured": 1,
+            "brand_id": {
+                "ref_type": "brands",
+                "ref_key": "brand_1"
+            },
+            "is_variation": 0,
+            "sale_type": 1,
+            "price": 599,
+            "sale_price": 479.99,
+            "start_date": "2025-01-01T00:00:00Z",
+            "end_date": "2025-12-31T23:59:59Z",
+            "length": 54,
+            "wide": 30,
+            "height": 36,
+            "weight": 65,
+            "tax_id": null,
+            "views": 0,
+            "stock_status": "in_stock",
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "products_image_1"
+            },
+            "product_type": "physical",
+            "barcode": "123456789013",
+            "cost_per_item": 300
+        },
+        {
+            "ref_key": "kids_bookshelf",
+            "name": "Montessori Kids Bookshelf",
+            "description": "Child-height bookshelf designed to encourage independent reading.",
+            "content": "<h2>Montessori Inspired</h2><p>Perfect height for toddlers to access their favorite books...</p>",
+            "status": "published",
+            "sku": "SN-BOOK-002-WHT",
+            "order": 2,
+            "quantity": 40,
+            "is_featured": 1,
+            "brand_id": {
+                "ref_type": "brands",
+                "ref_key": "brand_2"
+            },
+            "price": 159,
+            "stock_status": "in_stock",
+            "product_type": "physical",
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "products_image_2"
+            }
+        }
+    ],
+    "product_categories": [
+        {
+            "ref_key": "category_1",
+            "name": "Cribs & Toddler Beds",
+            "parent_id": 0,
+            "description": "Safe sleeping solutions for babies and toddlers",
+            "status": "published",
+            "order": 1,
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "simple_slider_items_image_2"
+            },
+            "is_featured": 1,
+            "icon": "crib-icon",
+            "icon_image": "crib-icon.png"
+        },
+        {
+            "ref_key": "category_2",
+            "name": "Storage & Organization",
+            "description": "Toy boxes, bookshelves, and storage solutions",
+            "status": "published",
+            "order": 2,
+            "image": {
+                "ref_type": "media_files",
+                "ref_key": "simple_slider_items_image_1"
+            },
+            "is_featured": 1
+        }
+    ],
+    "product_collections": [
+        {
+            "ref_key": "collection_1",
+            "name": "Dream Nursery Collection",
+            "slug": "/dream-nursery",
+            "description": "Complete nursery furniture sets for newborns",
+            "image": "dream-nursery-collection.jpg",
+            "status": "published",
+            "is_featured": 1
+        }
+    ],
+    "product_labels": [
+        {
+            "ref_key": "label_1",
+            "name": "Safety Certified",
+            "color": "green",
+            "status": "published"
+        }
+    ],
+    "product_tags": [
+        {
+            "ref_key": "product_tag_1",
+            "name": "non_toxic",
+            "description": "Non-toxic and child-safe materials",
+            "status": "published"
+        }
+    ],
+    "product_relations": [
+        {
+            "ref_key": "relation_1",
+            "product_id": {
+                "ref_type": "products",
+                "ref_key": "wooden_crib"
+            },
+            "product_category_ids": [
+                {
+                    "ref_type": "product_categories",
+                    "ref_key": "category_1"
+                }
+            ],
+            "product_collection_ids": [
+                {
+                    "ref_type": "product_collections",
+                    "ref_key": "collection_1"
+                }
+            ],
+            "product_label_ids": [
+                {
+                    "ref_type": "product_labels",
+                    "ref_key": "label_1"
+                }
+            ],
+            "product_tag_ids": [
+                {
+                    "ref_type": "product_tags",
+                    "ref_key": "product_tag_1"
+                }
+            ]
+        }
+    ],
+    "faq_categories": [
+        {
+            "ref_key": "general",
+            "name": "General Questions",
+            "order": 1,
+            "status": "published",
+            "description": "Common questions about our baby furniture"
+        },
+        {
+            "ref_key": "shipping",
+            "name": "Delivery & Assembly",
+            "order": 2,
+            "status": "published",
+            "description": "Questions about delivery and furniture assembly"
+        }
+    ],
+    "faqs": [
+        {
+            "ref_key": "shipping_faq",
+            "question": "Do you offer furniture assembly service?",
+            "answer": "Yes! We offer free assembly service for all furniture orders over $300.",
+            "category_id": {
+                "ref_type": "faq_categories",
+                "ref_key": "shipping"
+            },
+            "status": "published"
+        },
+        {
+            "ref_key": "safety_faq",
+            "question": "Are all products safety certified?",
+            "answer": "Absolutely! All our furniture meets or exceeds CPSC safety standards for children's furniture.",
+            "category_id": {
+                "ref_type": "faq_categories",
+                "ref_key": "general"
+            },
+            "status": "published"
+        }
+    ],
+    "teams": [
+        {
+            "ref_key": "ceo_profile",
+            "name": "Sarah Williams",
+            "photo": "sarah-williams.jpg",
+            "title": "Founder & CEO",
+            "location": "Portland, OR",
+            "socials": "instagram:@sarahbabydesign,pinterest:littledreamsco",
+            "status": "published",
+            "content": "<p>Sarah is a mom of three and child safety expert with over 10 years in furniture design...</p>",
+            "phone": "+1-555-DREAMS",
+            "email": "sarah@littledreams.com",
+            "address": "456 Children's Way, Portland, OR 97205",
+            "website": "https://sarahwilliams.com",
+            "description": "Passionate about creating safe, beautiful spaces for children"
+        },
+        {
+            "ref_key": "designer_profile",
+            "name": "Emma Johnson",
+            "photo": "emma-johnson.jpg",
+            "title": "Head of Design",
+            "location": "Seattle, WA",
+            "status": "published",
+            "phone": "+1-555-DESIGN",
+            "email": "emma@littledreams.com",
+            "description": "Montessori-trained designer specializing in child development spaces"
+        }
+    ],
+    "testimonials": [
+        {
+            "ref_key": "mom_testimonial",
+            "name": "Jennifer Martinez",
+            "content": "The crib is absolutely beautiful and so well-made! My baby sleeps peacefully and I love that it converts to a toddler bed.",
+            "image": "jennifer-martinez.jpg",
+            "company": "First-time Mom",
+            "status": "published"
+        },
+        {
+            "ref_key": "dad_testimonial",
+            "name": "David Chen",
+            "content": "Amazing customer service and the assembly team was fantastic. The nursery looks like something from a magazine!",
+            "image": "david-chen.jpg",
+            "company": "Dad of Twins",
+            "status": "published"
+        }
+    ],
+    "currencies": [
+        {
+            "ref_key": "usd",
+            "title": "US Dollar",
+            "symbol": "$",
+            "is_prefix_symbol": 1,
+            "decimals": 2,
+            "order": 0,
+            "is_default": true,
+            "exchange_rate": 1
+        },
+        {
+            "ref_key": "cad",
+            "title": "Canadian Dollar",
+            "symbol": "C$",
+            "is_prefix_symbol": 1,
+            "decimals": 2,
+            "order": 1,
+            "is_default": false,
+            "exchange_rate": 1.35
+        }
+    ],
+    "languages": [
+        {
+            "ref_key": "english",
+            "lang_name": "English",
+            "lang_locale": "en_US",
+            "lang_code": "en",
+            "lang_flag": "us.png",
+            "lang_is_default": 1,
+            "lang_order": 0,
+            "lang_is_rtl": 0
+        }
+    ],
+    "announcements": [
+        {
+            "ref_key": "nursery_sale_announcement",
+            "name": "Nursery Furniture Sale",
+            "content": "Create your dream nursery! Save up to 40% on cribs and furniture sets!",
+            "has_action": true,
+            "action_label": "Shop Nursery",
+            "action_url": "/products?category=cribs",
+            "action_open_new_tab": false,
+            "dismissible": true,
+            "start_date": "2025-06-01T00:00:00Z",
+            "end_date": "2025-08-31T23:59:59Z",
+            "is_active": true
+        }
+    ],
+    "widgets": [
+      {
+          "ref_key": "footer_newsletter1",
+          "widget_id": "SiteInfoWidget",
+          "sidebar_id": "footer_sidebar",
+          "theme": "theme1",
+          "position": 0,
+          "data": "{\"description\":\"Creating safe, beautiful spaces where little dreams come true. Premium baby and children's furniture designed with love and safety in mind.\",\"logo\":null}"
+      },
+      {
+          "ref_key": "CustomMenuWidget2",
+          "widget_id": "CustomMenuWidget",
+          "sidebar_id": "footer_sidebar",
+          "theme": "theme1",
+          "position": 1,
+          "data": "{\"name\":\"Customer Care\",\"menu_id\":\"information\"}"
+      },
+      {
+          "ref_key": "CustomMenuWidget3",
+          "widget_id": "CustomMenuWidget",
+          "sidebar_id": "footer_sidebar",
+          "theme": "theme1",
+          "position": 2,
+          "data": "{\"name\":\"My Account\",\"menu_id\":\"my-account\"}"
+      },
+      {
+          "ref_key": "CustomMenuWidget4",
+          "widget_id": "CustomMenuWidget",
+          "sidebar_id": "footer_sidebar",
+          "theme": "theme1",
+          "position": 3,
+          "data": "{\"name\":\"Follow Us\",\"menu_id\":\"social-network\"}"
+      },
+      {
+          "ref_key": "SiteCopyrightWidget1",
+          "widget_id": "SiteCopyrightWidget",
+          "sidebar_id": "footer_bottom_sidebar",
+          "theme": "theme1",
+          "position": 0,
+          "data": "{\"description\":\"Copyright 2025 © Little Dreams. All rights reserved. Creating magical spaces for children.\"}"
+      }
+    ]
+  }

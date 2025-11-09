@@ -1,0 +1,24 @@
+{
+    "brands": [
+    {
+      "ref_key": "brand_1",
+      "name": "Nike",
+      "description": "Just Do It - Athletic footwear and apparel",
+      "website": "https://www.nike.com",
+      "logo": "nike-logo.png",
+      "status": "published",
+      "order": 1,
+      "is_featured": 1
+    },
+    {
+      "ref_key": "brand_2",
+      "name": "Adidas", 
+      "description": "Impossible is Nothing - Sports brand",
+      "website": "https://www.adidas.com",
+      "logo": "adidas-logo.png",
+      "status": "published",
+      "order": 2,
+      "is_featured": 1
+    }
+  ]
+}

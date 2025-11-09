@@ -1,0 +1,152 @@
+{
+  "slugs": [
+    {
+        "ref_key": "home_theme_slug",
+        "key": "home-theme-1",
+        "reference_id": {
+            "ref_type": "products",
+            "ref_key": "product_1"
+        },
+        "reference_type": "Botble\\Ecommerce\\Models\\Product",
+        "prefix": "products"
+    }],
+    "brands": [
+    {
+      "ref_key": "brand_1",
+      "name": "Nike",
+      "description": "Just Do It - Athletic footwear and apparel",
+      "website": "https://www.nike.com",
+      "logo": "nike-logo.png",
+      "status": "published",
+      "order": 1,
+      "is_featured": 1
+    }
+  ],
+  "media_files": [
+    {
+        "ref_key": "product_1_image_1",
+        "query": "query from name seperated by +",
+        "page": "1",
+        "per_page": "1",
+        "order_by": "popular",
+        "auto_save": "true",
+        "user_id": "1",
+        "folder_id": "0",
+        "orientation":"portrait",
+        "size": "small"
+    },
+    {
+      "ref_key": "product_1_image_2",
+      "query": "query from name seperated by +",
+      "page": "1",
+      "per_page": "1",
+      "order_by": "latest",
+      "auto_save": "true",
+      "user_id": "1",
+      "folder_id": "0",
+      "orientation":"portrait",
+      "size": "small"
+  }],
+    "products": [
+    {
+      "ref_key": "product_1",
+      "name": "Nike Air Max 270",
+      "description": "The Nike Air Max 270 delivers visible Air cushioning and sleek style.",
+      "content": "<h2>Product Details</h2><p>Features Max Air unit for ultimate comfort...</p>",
+      "status": "published",
+      "images": {
+        "ref_type": "media_files",
+        "ref_key": "product_1_image_1"
+    },
+      "sku": "NIKE-AM-270-BLK",
+      "order": 1,
+      "quantity": 150,
+      "allow_checkout_when_out_of_stock": 0,
+      "with_storehouse_management": 1,
+      "is_featured": 1,
+      "brand_id": {
+        "ref_type": "brands",
+        "ref_key": "brand_1"
+      },
+      "is_variation": 0,
+      "sale_type": 1,
+      "price": 150.00,
+      "sale_price": 129.99,
+      "start_date": "2024-01-01T00:00:00Z",
+      "end_date": "2024-12-31T23:59:59Z",
+      "length": 12.5,
+      "wide": 4.5,
+      "height": 5.0,
+      "weight": 1.2,
+      "tax_id": null,
+      "views": 0,
+      "stock_status": "in_stock",
+      "image": {
+        "ref_type": "media_files",
+        "ref_key": "product_1_image_2"
+    },
+      "product_type": "physical",
+      "barcode": "123456789012",
+      "cost_per_item": 75.00
+    }
+  ],
+  "product_categories": [
+    {
+      "ref_key": "category_1",
+      "name": "Footwear",
+      "parent_id": 0,
+      "description": "All types of athletic and casual shoes",
+      "status": "published",
+      "order": 1,
+      "image": "footwear-category.jpg",
+      "is_featured": 1,
+      "icon": "shoe-icon",
+      "icon_image": "shoe-icon.png"
+    },
+    {
+      "ref_key": "running_shoes",
+      "name": "Running Shoes",
+      "parent_id": {
+        "ref_type": "product_categories",
+        "ref_key": "footwear"
+      },
+      "description": "Professional running shoes for athletes",
+      "status": "published",
+      "order": 1,
+      "image": "running-shoes.jpg",
+      "is_featured": 1
+    }
+  ],
+  "product_labels": [{
+    "ref_key": "label_1",
+    "name": "my label",
+    "color": "red",
+    "status": "published"
+  }],
+  "product_tags": [
+    {
+        "ref_key": "product_tag_1",
+        "name": "first_tag",
+        "description": "first_tag description",
+        "status": "published"
+    }
+  ],
+  "product_relations": [
+    {
+      "ref_key": "relation_1",
+      "product_id": { "ref_type": "products", "ref_key": "product_1" },
+      "product_category_ids": [
+        { "ref_type": "product_categories", "ref_key": "category_1" }
+      ],
+      "product_collection_ids": [
+        { "ref_type": "product_collections", "ref_key": "collection_1" }
+      ],
+      "product_label_ids": [
+        { "ref_type": "product_labels", "ref_key": "label_1" }
+      ],
+      "product_tag_ids": [
+        { "ref_type": "product_tags", "ref_key": "product_tag_1" }
+      ]
+    }
+  ]
+}

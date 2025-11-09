@@ -1,0 +1,21 @@
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const PageController_1 = __importDefault(require("../controllers/PageController"));
+const validateRequest_1 = require("../middleware/validateRequest");
+const pageValidation_1 = require("../validation/pageValidation");
+const router = (0, express_1.Router)();
+router.get('/pages', PageController_1.default.getAllPages);
+router.get('/pages/search', PageController_1.default.searchPages);
+router.get('/pages/:id', PageController_1.default.getPageById);
+router.post('/pages', (0, validateRequest_1.validateRequest)(pageValidation_1.createPageSchema), PageController_1.default.createPage);
+router.put('/pages/:id', (0, validateRequest_1.validateRequest)(pageValidation_1.updatePageSchema), PageController_1.default.updatePage);
+router.delete('/pages/:id', PageController_1.default.deletePage);
+router.get('/shortcodes/search', PageController_1.default.searchPagesByShortcode);
+router.get('/shortcodes/used', PageController_1.default.getUsedShortcodes);
+router.post('/shortcodes/validate', (0, validateRequest_1.validateRequest)(pageValidation_1.validateShortcodeSchema), PageController_1.default.validateShortcodes);
+router.post('/shortcodes/convert', (0, validateRequest_1.validateRequest)(pageValidation_1.convertShortcodeSchema), PageController_1.default.convertShortcodes);
+exports.default = router;
