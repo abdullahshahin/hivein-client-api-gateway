@@ -1,4 +1,4 @@
-# oreon-client-api-gateway
+# hivein-client-api-gateway
 
 A modular TypeScript API application that provides CRUD operations for MySQL databases using Sequelize ORM.
 
